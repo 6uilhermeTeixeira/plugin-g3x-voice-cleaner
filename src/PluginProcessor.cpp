@@ -1,4 +1,5 @@
 #include "PluginProcessor.hpp"
+#include "PluginEditor.hpp"
 #include <array>
 #include <memory>
 #include "ParameterIds.hpp"
@@ -42,7 +43,7 @@ void PluginProcessor::processBlock(juce::AudioBuffer<float>& buffer, juce::MidiB
   engine_.process(channels.data(), juce::jmin(2, buffer.getNumChannels()), buffer.getNumSamples());
 }
 juce::AudioProcessorEditor* PluginProcessor::createEditor() {
-  return new juce::GenericAudioProcessorEditor(*this);
+  return new PluginEditor(*this, state_, getName(), "Voice noise reduction • compare cleaned and removed signals");
 }
 void PluginProcessor::getStateInformation(juce::MemoryBlock& dest) {
   auto snapshot = state_.copyState();
