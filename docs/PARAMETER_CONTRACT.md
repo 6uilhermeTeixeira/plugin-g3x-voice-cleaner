@@ -22,7 +22,7 @@ Presets de fábrica: Default, Light Cleanup, Noisy Room. Cada preset parte dos p
 
 Latência declarada: **256 samples**.
 
-Varredura DSP em Release: 44,1/48/96 kHz, blocos 64/256/1024, mono/estéreo e sinais com silêncio, impulso, DC, seno, NaN e Inf. Maior uso medido: **3.35% de um núcleo** nesta VM. A medida cobre apenas o motor DSP, sem custo de host, e deve ser repetida no equipamento de release.
+Varredura DSP em Release: 44,1/48/96 kHz, blocos 64/256/1024, mono/estéreo e sinais com silêncio, impulso, DC, seno, ruído, extremos, NaN/Inf e parâmetros finitos fora da faixa. Maior uso medido: **3.61% de um núcleo** nesta VM. A medida cobre apenas o motor DSP, sem custo de host, e deve ser repetida no equipamento de release.
 
 Pico RSS do processo de varredura nesta VM: **4.2 MiB** (inclui runtime e processo).
 
