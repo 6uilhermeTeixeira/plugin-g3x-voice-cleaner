@@ -59,7 +59,7 @@ Info:  => Event Buses: [0 In(s) => 0 Out(s)]
 
 [Scan Parameters]
 Info:  ===Scan Parameters ====================================
-Info:  This component exports 9 parameter(s)
+Info:  This component exports 10 parameter(s)
 Info:     Parameter 000 (id=1416424017): [title="Reduction"] [unit=""] [type = Float, default = 0.500000, unit = 0]
 Info:     Parameter 001 (id=564403871): [title="Sensitivity"] [unit=""] [type = Float, default = 0.500000, unit = 0]
 Info:     Parameter 002 (id=1132799787): [title="Artifact control"] [unit=""] [type = Float, default = 0.500000, unit = 0]
@@ -70,6 +70,8 @@ Info:     Parameter 006 (id=70182239): [title="Output"] [unit=""] [type = Float,
 Info:     Parameter 007 (id=773352680): [title="Bypass"] [unit=""] [type = Toggle, default = 0.000000, unit = 0]
 Info:     Parameter 008 (id=1652125811): [title="Bypass"] [unit=""] [type = Toggle, default = 0.000000, unit = 0]
 Info:  =>Parameter 008 (id=1652125811): [title="Bypass"] has the same title as another parameter in this unit = 0!
+Info:     Parameter 009 (id=1886548852): [title="Program"] [unit=""] [type = Discrete, default = 0.000000, unit = 0]
+Info:  =>Parameter 009 (id=1886548852) is kIsProgramChange, but not a kIsList!
 [Succeeded]
 
 [MIDI Mapping]
@@ -89,8 +91,10 @@ Info:     Unit000 (ID = 0): "Root Unit" (parent ID = -1, programlist ID = 188654
 
 [Scan Programs]
 Info:  ===Scan Programs ====================================
-Info:  Programlist 000 (id=1886548852):  "Factory Presets" (1 programs).
+Info:  Programlist 000 (id=1886548852):  "Factory Presets" (3 programs).
 Info:  Programlist 000->Program 000: "Default"
+Info:  Programlist 000->Program 001: "Light Cleanup"
+Info:  Programlist 000->Program 002: "Noisy Room"
 [Succeeded]
 
 [Terminate/Initialize]
@@ -231,6 +235,7 @@ Info:  ===Accuracy: Block, 1 Parameters, Change every100 Samples ===============
 
 [Accuracy: Sample, 1 Parameters, Change every100 Samples]
 Info:  ===Accuracy: Sample, 1 Parameters, Change every100 Samples ====================================
+Info:     Not all points have been read via IParameterChanges
 Info:     Not all points have been read via IParameterChanges
 [Succeeded]
 
