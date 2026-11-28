@@ -2,10 +2,11 @@
 
 Redução de ruído estacionário moderado em voz falada e cantada, com controle de artefatos.
 
-**Estado:** M0 — planejamento. Ainda não há código de plugin ou DSP.
+**Estado:** M1/M2 — protótipo DSP com testes; alvos VST3/Standalone e interface genérica em validação.
 
 - [PRD](PRD.md)
 - [Marcos](docs/MILESTONES.md)
+- [Estado da implementação](docs/IMPLEMENTATION_STATUS.md)
 - [Checklist de validação e release](docs/RELEASE_CHECKLIST.md)
 - [Imagem e fontes de referência](docs/references/README.md)
 
