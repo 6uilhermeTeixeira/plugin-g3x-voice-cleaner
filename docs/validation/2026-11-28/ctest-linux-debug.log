@@ -1,0 +1,7 @@
+Test project /home/ai-agent/plugins-audio/plugin-g3x-voice-cleaner/build-dsp
+    Start 1: G3XVoiceCleanerDSP
+1/1 Test #1: G3XVoiceCleanerDSP ...............   Passed    0.10 sec
+
+100% tests passed, 0 tests failed out of 1
+
+Total Test time (real) =   0.10 sec
